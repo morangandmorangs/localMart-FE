@@ -1,14 +1,16 @@
-import { Link } from "react-router-dom";
+import { APP_LINKS } from "../../config/apps";
 import { ArrowRightIcon, CalendarIcon, GiftIcon, SparkleIcon } from "./Icons";
 import { Tag } from "./Tag";
 
-/** Both plans are set up in <PlanSection />, further down the page. */
+/** All three are Customer App features, so every link here opens the app on
+ *  Google Play. */
 const PLANS = [
   { name: "Daily Ration + Wallet", Icon: CalendarIcon },
   { name: "Occasional Order", Icon: GiftIcon },
 ];
 
-/** Hero card beside the shop tiles: the AI diet planner and the two plans. */
+/** Hero card beside the shop tiles: the AI diet planner and the two plans,
+ *  each sending the shopper to the Customer App. */
 export function PlanSmarter() {
   return (
     <section className='lm-smarter' aria-labelledby='lm-smarter-title'>
@@ -19,7 +21,13 @@ export function PlanSmarter() {
         <Tag tone='plan'>AI + PLANNING</Tag>
       </div>
 
-      <Link className='lm-smarter__ai' to='/ai-diet-planner'>
+      <a
+        className='lm-smarter__ai'
+        href={APP_LINKS.customer}
+        target='_blank'
+        rel='noopener noreferrer'
+        aria-label='AI Diet Planner, in the Local Mart Customer App'
+      >
         <span className='lm-smarter__ai-mark'>
           <SparkleIcon />
         </span>
@@ -32,12 +40,18 @@ export function PlanSmarter() {
           </span>
         </span>
         <ArrowRightIcon className='lm-smarter__ai-arrow' />
-      </Link>
+      </a>
 
       <ul className='lm-smarter__plans'>
         {PLANS.map(({ name, Icon }) => (
           <li key={name}>
-            <a className='lm-smarter__plan' href='#plan'>
+            <a
+              className='lm-smarter__plan'
+              href={APP_LINKS.customer}
+              target='_blank'
+              rel='noopener noreferrer'
+              aria-label={`${name}, in the Local Mart Customer App`}
+            >
               <span className='lm-smarter__plan-top'>
                 <Icon className='lm-smarter__plan-icon' />
                 <Tag tone='plan'>PLAN</Tag>
@@ -47,6 +61,8 @@ export function PlanSmarter() {
           </li>
         ))}
       </ul>
+
+      <p className='lm-smarter__note'>In the Local Mart Customer App on Google Play</p>
     </section>
   );
 }

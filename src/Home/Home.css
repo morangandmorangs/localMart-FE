@@ -721,6 +721,11 @@
   width: 22px;
   height: 22px;
 }
+.lm-smarter__note {
+  margin-top: var(--lm-s3);
+  font-size: 12px;
+  color: var(--lm-muted);
+}
 .lm-smarter__plan-name {
   display: block;
   margin-top: var(--lm-s3);
