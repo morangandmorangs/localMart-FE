@@ -11,6 +11,8 @@ const PAGE_TITLES: Record<string, string> = {
   "/sell": "Sell on Local Mart",
   "/help": "Help - Local Mart",
   "/terms": "Terms - Local Mart",
+  "/privacy-policy": "Privacy Policy - Local Mart",
+  "/account-deletion": "Delete your account - Local Mart",
   "/support": "Support - Local Mart",
   "/get-app": "Get the app - Local Mart",
   "/search": "Search - Local Mart",

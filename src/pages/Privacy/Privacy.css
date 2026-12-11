@@ -1,0 +1,49 @@
+.lm-policy {
+  width: min(100% - (var(--lm-gutter) * 2), 52rem);
+}
+.lm-policy h2 {
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--lm-brand-ink);
+  margin-block: var(--lm-s6) var(--lm-s2);
+}
+.lm-policy h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--lm-brand-ink);
+  margin-block: var(--lm-s4) var(--lm-s2);
+}
+.lm-policy p {
+  margin-bottom: var(--lm-s3);
+}
+.lm-policy ol {
+  margin: 0 0 var(--lm-s5) var(--lm-s5);
+  display: grid;
+  gap: var(--lm-s2);
+  list-style: decimal;
+}
+.lm-policy__table {
+  overflow-x: auto;
+  margin-bottom: var(--lm-s4);
+}
+.lm-policy table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.lm-policy th,
+.lm-policy td {
+  text-align: left;
+  vertical-align: top;
+  padding: var(--lm-s2) var(--lm-s3);
+  border: 1px solid currentColor;
+  border-color: color-mix(in srgb, currentColor 20%, transparent);
+}
+.lm-policy th {
+  color: var(--lm-brand-ink);
+  font-weight: 600;
+}
+.lm-policy__legal {
+  margin-top: var(--lm-s6);
+  font-size: 13px;
+}

@@ -3,6 +3,7 @@ const LINKS = [
   { href: '/sell', label: 'Sell on Local Mart' },
   { href: '/help', label: 'Help' },
   { href: '/terms', label: 'Terms' },
+  { href: '/privacy-policy', label: 'Privacy' },
 ];
 
 export function Footer() {
