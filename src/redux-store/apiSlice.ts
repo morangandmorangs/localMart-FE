@@ -1,7 +1,7 @@
 import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query/react";
 
 /**
- * localMart-BEE. Production builds read VITE_API_URL from .env.production
+ * localMart-BE. Production builds read VITE_API_URL from .env.production
  * (the Cloud Run URL); in development "/api" goes through the Vite proxy to
  * the local backend, so no CORS setup is needed.
  *

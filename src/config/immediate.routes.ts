@@ -3,6 +3,8 @@ import AiDietPlannerPage from "../Plan-features/AiDietPlannerPage";
 import Home from "../Home/Home";
 import NotFoundPage from "../pages/NotFound/NotFoundPage";
 import InfoPage from "../pages/Info/InfoPage";
+import PrivacyPolicyPage from "../pages/Privacy/PrivacyPolicyPage";
+import AccountDeletionPage from "../pages/AccountDeletion/AccountDeletionPage";
 import GetAppPage from "../pages/GetApp/GetAppPage";
 import SearchPage from "../pages/Search/SearchPage";
 import RestaurantPage from "../Category/RestaurantPage";
@@ -23,6 +25,8 @@ export const immediateRoutes = [
   { path: "/help", component: InfoPage },
   { path: "/terms", component: InfoPage },
   { path: "/support", component: InfoPage },
+  { path: "/privacy-policy", component: PrivacyPolicyPage },
+  { path: "/account-deletion", component: AccountDeletionPage },
 ];
 
 export const fallbackRoute = { path: "*", component: NotFoundPage };

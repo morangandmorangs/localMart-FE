@@ -1,7 +1,7 @@
 /// <reference types="vite/client" />
 
 interface ImportMetaEnv {
-  /** localMart-BEE base URL, ending in /api. Unset in development: "/api" is proxied. */
+  /** localMart-BE base URL, ending in /api. Unset in development: "/api" is proxied. */
   readonly VITE_API_URL?: string;
   /** Firebase Analytics. Leave the measurement ID unset to run without it. */
   readonly VITE_FIREBASE_API_KEY?: string;

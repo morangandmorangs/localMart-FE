@@ -1,5 +1,5 @@
 /** Below this, the card says how few are left instead of just "in stock".
- *  Matches LOW_STOCK_THRESHOLD in localMart-BEE. */
+ *  Matches LOW_STOCK_THRESHOLD in localMart-BE. */
 const LOW_STOCK_THRESHOLD = 10;
 
 /**
