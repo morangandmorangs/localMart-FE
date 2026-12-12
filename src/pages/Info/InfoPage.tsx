@@ -13,7 +13,7 @@ interface InfoContent {
   cta?: { label: string; href: string };
 }
 
-// Placeholder copy — swap in the real text (especially Terms) before launch.
+// Placeholder copy — swap in the real text before launch.
 const CONTENT: Record<string, InfoContent> = {
   "/about": {
     title: "About Local Mart",
@@ -45,11 +45,6 @@ const CONTENT: Record<string, InfoContent> = {
       "Prescription medicine is checked by a pharmacist before it is dispensed.",
     ],
     cta: { label: "Get the Local Mart app", href: GET_APP_PATH },
-  },
-  "/terms": {
-    title: "Terms",
-    intro: "The terms of using Local Mart are being finalised.",
-    points: ["Please check back soon for the full terms."],
   },
   "/support": {
     title: "Support",
