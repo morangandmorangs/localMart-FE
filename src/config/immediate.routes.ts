@@ -5,6 +5,7 @@ import NotFoundPage from "../pages/NotFound/NotFoundPage";
 import InfoPage from "../pages/Info/InfoPage";
 import TermsPage from "../pages/Terms/TermsPage";
 import PrivacyPolicyPage from "../pages/Privacy/PrivacyPolicyPage";
+import MerchantPrivacyPolicyPage from "../pages/Privacy/MerchantPrivacyPolicyPage";
 import AccountDeletionPage from "../pages/AccountDeletion/AccountDeletionPage";
 import GetAppPage from "../pages/GetApp/GetAppPage";
 import SearchPage from "../pages/Search/SearchPage";
@@ -27,6 +28,7 @@ export const immediateRoutes = [
     { path: "/support", component: InfoPage },
   { path: "/terms", component: TermsPage },
   { path: "/privacy-policy", component: PrivacyPolicyPage },
+  { path: "/privacy-policy/merchant-app", component: MerchantPrivacyPolicyPage },
   { path: "/account-deletion", component: AccountDeletionPage },
 ];
 
