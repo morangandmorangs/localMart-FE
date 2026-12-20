@@ -3,39 +3,10 @@ import { Link } from "react-router-dom";
 import { Footer } from "../../Home/components/Footer";
 import { Header } from "../../Home/components/Header";
 import "../Info/Info.css";
+import { PolicyTable as Table } from "./PolicyTable";
 import "./Privacy.css";
 
 const EMAIL = "[Official privacy support email]";
-
-interface TableProps {
-  head: string[];
-  rows: string[][];
-}
-
-function Table({ head, rows }: TableProps) {
-  return (
-    <div className='lm-policy__table'>
-      <table>
-        <thead>
-          <tr>
-            {head.map((h) => (
-              <th key={h}>{h}</th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map((r) => (
-            <tr key={r[0]}>
-              {r.map((c, i) => (
-                <td key={i}>{c}</td>
-              ))}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-  );
-}
 
 export default function PrivacyPolicyPage() {
   return (
